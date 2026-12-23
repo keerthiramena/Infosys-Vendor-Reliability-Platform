@@ -1,0 +1,163 @@
+{
+  "app_boot": false,
+  "app_title": "Vendor Reliability Intelligence Platform",
+  "app_boot_error": "'_IncludedRouter' object has no attribute 'path'",
+  "imported_modules_count": 59,
+  "import_errors_count": 0,
+  "import_errors": [],
+  "openapi_generation": false,
+  "openapi_error": "module 'app' has no attribute 'openapi'",
+  "total_test_files": 32,
+  "passed_tests": 22,
+  "failed_tests": 10,
+  "test_details": [
+    {
+      "file": "tests\\analytics\\test_analytics_repo.py",
+      "status": "PASS"
+    },
+    {
+      "file": "tests\\analytics\\test_analytics_router.py",
+      "status": "FAIL",
+      "stdout": "\n=== SETUP: Admin Auth Setup ===\n",
+      "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\amare\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\urllib\\request.py\", line 1319, in do_open\n    h.request(req.get_method(), req.selector, req.data, headers,\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n              encode_chunked=req.has_header('Transfer-encoding'))\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\amare\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\http\\client.py\", line 1358,"
+    },
+    {
+      "file": "tests\\analytics\\test_analytics_schemas.py",
+      "status": "PASS"
+    },
+    {
+      "file": "tests\\analytics\\test_analytics_service_unit.py",
+      "status": "PASS"
+    },
+    {
+      "file": "tests\\delivery\\test_delivery_repo.py",
+      "status": "PASS"
+    },
+    {
+      "file": "tests\\delivery\\test_delivery_router.py",
+      "status": "FAIL",
+      "stdout": "\n=== SETUP: Auth, Vendor & PO Setup ===\n",
+      "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\amare\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\urllib\\request.py\", line 1319, in do_open\n    h.request(req.get_method(), req.selector, req.data, headers,\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n              encode_chunked=req.has_header('Transfer-encoding'))\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\amare\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\http\\client.py\", line 1358,"
+    },
+    {
+      "file": "tests\\delivery\\test_delivery_schemas.py",
+      "status": "PASS"
+    },
+    {
+      "file": "tests\\delivery\\test_delivery_service_unit.py",
+      "status": "PASS"
+    },
+    {
+      "file": "tests\\invoice\\test_invoice_repo.py",
+      "status": "PASS"
+    },
+    {
+      "file": "tests\\invoice\\test_invoice_router.py",
+      "status": "FAIL",
+      "stdout": "\n=== SETUP: Auth, Vendor & PO Setup ===\n",
+      "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\amare\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\urllib\\request.py\", line 1319, in do_open\n    h.request(req.get_method(), req.selector, req.data, headers,\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n              encode_chunked=req.has_header('Transfer-encoding'))\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\amare\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\http\\client.py\", line 1358,"
+    },
+    {
+      "file": "tests\\invoice\\test_invoice_schemas.py",
+      "status": "PASS"
+    },
+    {
+      "file": "tests\\invoice\\test_invoice_service_unit.py",
+      "status": "PASS"
+    },
+    {
+      "file": "tests\\procurement\\test_procurement_repo.py",
+      "status": "PASS"
+    },
+    {
+      "file": "tests\\procurement\\test_procurement_router.py",
+      "status": "FAIL",
+      "stdout": "\n=== SETUP: Auth & Vendor Setup ===\n",
+      "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\amare\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\urllib\\request.py\", line 1319, in do_open\n    h.request(req.get_method(), req.selector, req.data, headers,\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n              encode_chunked=req.has_header('Transfer-encoding'))\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\amare\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\http\\client.py\", line 1358,"
+    },
+    {
+      "file": "tests\\procurement\\test_procurement_schemas.py",
+      "status": "PASS"
+    },
+    {
+      "file": "tests\\procurement\\test_procurement_service_unit.py",
+      "status": "PASS"
+    },
+    {
+      "file": "tests\\reports\\test_report_repository.py",
+      "status": "PASS"
+    },
+    {
+      "file": "tests\\reports\\test_report_router.py",
+      "status": "PASS"
+    },
+    {
+      "file": "tests\\reports\\test_report_service.py",
+      "status": "PASS"
+    },
+    {
+      "file": "tests\\reports\\test_reports_schemas.py",
+      "status": "PASS"
+    },
+    {
+      "file": "tests\\reports\\test_reports_schemas_v2.py",
+      "status": "PASS"
+    },
+    {
+      "file": "tests\\user\\test_delete_fix.py",
+      "status": "FAIL",
+      "stdout": "\n=== TEST 1: Create fresh user for deletion ===\n",
+      "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\amare\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\urllib\\request.py\", line 1319, in do_open\n    h.request(req.get_method(), req.selector, req.data, headers,\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n              encode_chunked=req.has_header('Transfer-encoding'))\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\amare\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\http\\client.py\", line 1358,"
+    },
+    {
+      "file": "tests\\vendor\\test_vendor_rbac.py",
+      "status": "FAIL",
+      "stdout": "\n=== SETUP: Obtaining Auth Tokens ===\n",
+      "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\amare\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\urllib\\request.py\", line 1319, in do_open\n    h.request(req.get_method(), req.selector, req.data, headers,\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n              encode_chunked=req.has_header('Transfer-encoding'))\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\amare\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\http\\client.py\", line 1358,"
+    },
+    {
+      "file": "tests\\vendor\\test_vendor_repo.py",
+      "status": "FAIL",
+      "stdout": "\n=== TEST 1: POST /vendors (create) ===\n",
+      "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\amare\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\urllib\\request.py\", line 1319, in do_open\n    h.request(req.get_method(), req.selector, req.data, headers,\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n              encode_chunked=req.has_header('Transfer-encoding'))\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\amare\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\http\\client.py\", line 1358,"
+    },
+    {
+      "file": "tests\\vendor\\test_vendor_router.py",
+      "status": "FAIL",
+      "stdout": "\n=== TEST 1: POST /vendors (Create) ===\n",
+      "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\amare\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\urllib\\request.py\", line 1319, in do_open\n    h.request(req.get_method(), req.selector, req.data, headers,\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n              encode_chunked=req.has_header('Transfer-encoding'))\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\amare\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\http\\client.py\", line 1358,"
+    },
+    {
+      "file": "tests\\vendor\\test_vendor_schemas.py",
+      "status": "PASS"
+    },
+    {
+      "file": "tests\\vendor\\test_vendor_service.py",
+      "status": "FAIL",
+      "stdout": "\n=== TEST 1: Create vendor (baseline) ===\n",
+      "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\amare\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\urllib\\request.py\", line 1319, in do_open\n    h.request(req.get_method(), req.selector, req.data, headers,\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n              encode_chunked=req.has_header('Transfer-encoding'))\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\amare\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\http\\client.py\", line 1358,"
+    },
+    {
+      "file": "tests\\vendor\\test_vendor_service_unit.py",
+      "status": "PASS"
+    },
+    {
+      "file": "tests\\vendor_performance\\test_vendor_performance_repo.py",
+      "status": "PASS"
+    },
+    {
+      "file": "tests\\vendor_performance\\test_vendor_performance_router.py",
+      "status": "FAIL",
+      "stdout": "\n=== SETUP: Auth & Vendor Setup ===\n",
+      "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\amare\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\urllib\\request.py\", line 1319, in do_open\n    h.request(req.get_method(), req.selector, req.data, headers,\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n              encode_chunked=req.has_header('Transfer-encoding'))\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\amare\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\http\\client.py\", line 1358,"
+    },
+    {
+      "file": "tests\\vendor_performance\\test_vendor_performance_schemas.py",
+      "status": "PASS"
+    },
+    {
+      "file": "tests\\vendor_performance\\test_vendor_performance_service_unit.py",
+      "status": "PASS"
+    }
+  ]
+}
